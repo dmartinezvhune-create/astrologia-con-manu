@@ -90,7 +90,7 @@ details>div{padding:0 20px 18px;color:#d8d3c6}
 .btn.o{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 .btn.s{padding:7px 13px;font-size:13px}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.navcards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.navcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media(max-width:960px){.navcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.navcards{grid-template-columns:1fr}}
 .navcards a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:24px;transition:.25s}
